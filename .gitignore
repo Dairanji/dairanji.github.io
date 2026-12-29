@@ -1,0 +1,6 @@
+# Keep local backup / unused certificate PDFs out of the public repo
+assets/certificates/
+
+# OS junk
+.DS_Store
+Thumbs.db
